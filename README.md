@@ -106,6 +106,6 @@ Hikari/
 
 ## Contact
 
-For any inquiries, please contact [Yash Sharma](mailto:vakhariadhruvi06@gmail.com).
+For any inquiries, please contact [Dhruvi Vakharia ](mailto:vakhariadhruvi06@gmail.com).
 
 ---
